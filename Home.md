@@ -14,8 +14,7 @@
         <div class="content">
             <h1 id="introduction">Introduction</h1>
             <p>Welcome to the Recording API! You can use our API to access Recording API endpoints, which can get information on various Recording files, and folders in our database for your account.</p>
-            <p>We have language bindings in Shell, C#, JAVA, PHP, GO and many more! You can view code examples in the dark area to the right, and you can switch the programming language of the examples with the tabs in the top right.</p>
-            <!--<p>This example API documentation page was created with <a href="https://github.com/lord/slate">Slate</a>. Feel free to edit it and use it as a base for your own API's documentation.</p>-->
+            <p>We have language bindings in Shell, C#, JAVA, PHP, GO and many more! You can view code examples in the dark area to the right, and you can switch the programming language of the examples with the tabs in the top right.</p>           
             <h1 id="authentication">Authentication</h1>                      
         <blockquote>
                 <p>Make sure to replace <code>553a431e192d2553a431e1930f</code> with your API key.</p>
@@ -25,9 +24,7 @@
             <p><code>api_key: 553a431e192d2553a431e1930f</code></p>
             <aside class="notice">
                 You must replace <code>553a431e192d2553a431e1930f</code> with your personal API key.
-            </aside>
-
-            <!--Register Phone-->
+            </aside>           
             <h1 id="register">Register</h1>
             <p>You need to register on the app using your phone number with country code to get verified the phone and get API key</p>
             <h2 id="reg-phone">Register Phone</h2>
@@ -78,9 +75,7 @@ var resp = <span  class="cpk">Api</span>.RegisterPhone("+1", "3133073896");</cod
                         <td>the value of the token</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of Register Phone-->
-            <!--Verify Phone-->
+            </table>         
             <h2 id="verify-phone">Verify Phone</h2>
             <blockquote>
                 <p>
@@ -199,16 +194,7 @@ var param = new <span class="cpk">GetFileRequest</span>
     op = <span class="cpk">OperationType</span>.greater
 };           
 var response = <span class="cpk">Api</span>.GetFiles(param);</span></code></pre>
-            <!-- <pre class="highlight python tab-python" style="display: none;"><code><span class="kn">import</span> <span class="nn">file</span>
-    <span class="n">api</span> <span class="o">=</span> <span class="n">file</span><span class="o">.</span><span class="n">authorize</span><span class="p">(</span><span class="s">'553a431e192d2553a431e1930f'</span><span class="p">)</span>
-    <span class="n">api</span><span class="o">.</span><span class="n">files</span><span class="o">.</span><span class="n">get</span><span class="p">()</span>
-    </code></pre> -->
 
-
-            <!--<pre class="highlight javascript tab-javascript" style="display: none;"><code><span class="kr">const</span> <span class="nx">file</span> <span class="o">=</span> <span class="nx">require</span><span class="p">(</span><span class="s1">'file'</span><span class="p">);</span>
-    <span class="kd">let</span> <span class="nx">api</span> <span class="o">=</span> <span class="nx">file</span><span class="p">.</span><span class="nx">authorize</span><span class="p">(</span><span class="s1">'553a431e192d2553a431e1930f'</span><span class="p">);</span>
-    <span class="kd">let</span> <span class="nx">files</span> <span class="o">=</span> <span class="nx">api</span><span class="p">.</span><span class="nx">files</span><span class="p">.</span><span class="nx">get</span><span class="p">();</span>
-    </code></pre>-->
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
@@ -579,9 +565,7 @@ var getMetaFilesResp = <span class="cpk">Api</span>.GetMetaFiles(parentId);</cod
                         <td>the parent_id the id of the parent file</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of Get Meta File-->
-            <!--Delete Meta File-->
+            </table>           
             <h2 id="delete-meta-file">Delete Meta File(s)</h2>
             <blockquote>
                 <p>The Delete Meta Files Request Code Example:</p>
@@ -595,11 +579,7 @@ var getMetaFilesResp = <span class="cpk">Api</span>.GetMetaFiles(parentId);</cod
 <code id="tab-csharp-delete-meta-files-req"><span class="cpk">using Recording;</span>
 var fileId = &quot;123&quot;;
 Api.ApiKey = &quot;557872b508520557872b50855c&quot;;
-var getMetaFilesResp = <span class="cpk">Api</span>.DeleteMetaFiles(ids: "697,698", parent_id: null);</code></pre>
-            <!--<pre class="highlight javascript tab-javascript" style="display: none;"><code><span class="kr">const</span> <span class="nx">file</span> <span class="o">=</span> <span class="nx">require</span><span class="p">(</span><span class="s1">'file'</span><span class="p">);</span>
-    <span class="kd">let</span> <span class="nx">api</span> <span class="o">=</span> <span class="nx">file</span><span class="p">.</span><span class="nx">authorize</span><span class="p">(</span><span class="s1">'553a431e192d2553a431e1930f'</span><span class="p">);</span>
-    <span class="kd">let</span> <span class="nx">max</span> <span class="o">=</span> <span class="nx">api</span><span class="p">.</span><span class="nx">files</span><span class="p">.</span><span class="k">delete</span><span class="p">(</span><span class="mi">2</span><span class="p">);</span>
-    </code></pre>-->
+var getMetaFilesResp = <span class="cpk">Api</span>.DeleteMetaFiles(ids: "697,698", parent_id: null);</code></pre>          
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
@@ -638,8 +618,7 @@ var getMetaFilesResp = <span class="cpk">Api</span>.DeleteMetaFiles(ids: "697,69
                         <td>the parent_id, if provided, deletes all files</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--Update File-->
+            </table>           
             <h2 id="update-file">Update File</h2>
             <blockquote>
                 <p>The Update File Request Code Example: </p>
@@ -757,27 +736,17 @@ response = <span class="cpk">Api</span>.UpdateFile(options);</code></pre>
                     </tr>
                 </tbody>
             </table>
-            <!--End of Update File-->
-
             <h2 id="delete-file">Delete File(s)</h2>
             <blockquote>
                 <p>The Delete File Request Code Example:</p>
-            </blockquote>
-            <!--<pre class="highlight python tab-python" style="display: none;"><code><span class="kn">import</span> <span class="nn">file</span>
-    <span class="n">api</span> <span class="o">=</span> <span class="n">file</span><span class="o">.</span><span class="n">authorize</span><span class="p">(</span><span class="s">'553a431e192d2553a431e1930f'</span><span class="p">)</span>
-    <span class="n">api</span><span class="o">.</span><span class="n">files</span><span class="o">.</span><span class="n">delete</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
-    </code></pre>-->
+            </blockquote>          
             <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-delete-file-req"><img class="clippy" src="images/clippy.svg"></button>
 <code id="tab-shell-delete-file-req">curl -X POST https://app2.virtualbrix.net/rapi/delete_files/ -d \
 &quot;api_key=557872b508520557872b50855c&amp;ids=13,14&quot;</code></pre>
             <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-delete-file-req"><img class="clippy" src="images/clippy.svg"></button>
 <code id="tab-csharp-delete-file-req"><span class="cpk">using</span><span> System</span>
 <span class="cpk">using</span><span> Recording</span>
-response = <span class="cpk">Api</span>.DeleteFiles(ids:&quot;1,2&quot;);</code></pre>
-            <!--<pre class="highlight javascript tab-javascript" style="display: none;"><code><span class="kr">const</span> <span class="nx">file</span> <span class="o">=</span> <span class="nx">require</span><span class="p">(</span><span class="s1">'file'</span><span class="p">);</span>
-    <span class="kd">let</span> <span class="nx">api</span> <span class="o">=</span> <span class="nx">file</span><span class="p">.</span><span class="nx">authorize</span><span class="p">(</span><span class="s1">'553a431e192d2553a431e1930f'</span><span class="p">);</span>
-    <span class="kd">let</span> <span class="nx">max</span> <span class="o">=</span> <span class="nx">api</span><span class="p">.</span><span class="nx">files</span><span class="p">.</span><span class="k">delete</span><span class="p">(</span><span class="mi">2</span><span class="p">);</span>
-    </code></pre>-->
+response = <span class="cpk">Api</span>.DeleteFiles(ids:&quot;1,2&quot;);</code></pre>          
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
@@ -811,9 +780,7 @@ response = <span class="cpk">Api</span>.DeleteFiles(ids:&quot;1,2&quot;);</code>
                         <td>the comma separated id that need to be deleted. comma separated ids limit is 30</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of Delete File-->
-            <!--Clone File-->
+            </table>        
             <h2 id="clone-file">Clone File</h2>
             <blockquote>
                 <p>The Clone File Request Code Example:</p>
@@ -1204,9 +1171,7 @@ var response = <span class="cpk">Api</span>.VerifyFolderPassword(name:&quot;test
                         <td>pass for the folder</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of Verify Folder Password-->
-            <!--Start of Delete Folder-->
+            </table>   
             <h2 id="delete-folder">Delete Folder</h2>
             <blockquote>
                 <p>The Delete Folder Request Code Example: </p>
@@ -1215,14 +1180,12 @@ var response = <span class="cpk">Api</span>.VerifyFolderPassword(name:&quot;test
 <code id="tab-shell-delete-folder-req">curl -X POST https://app2.virtualbrix.net/rapi/delete_folder/ -d \
 &quot;api_key=557872b508520557872b50855c
 &amp;id=33
-&amp;move_to=10&quot;</code></pre>
-            <!-- .NET Code Request -->
+&amp;move_to=10&quot;</code></pre>        
             <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-delete-folder-req" data-clipboard-title="tab-csharp-delete-folder"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
 <code id="tab-csharp-delete-folder-req" data-clipboard-title="csharp-delete-folder-req"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var response = <span class="cpk">Api</span>.VerifyFolderPassword(id:&quot;33&quot;, move_to: &quot;10&quot;);</code></pre>
-            <!-- End .NET Code Request -->
-            <blockquote>
+                       <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
             <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#delete-folder-resp"> <img class="clippy" src="images/clippy.svg" alt="Copy"></button>
@@ -1259,9 +1222,7 @@ var response = <span class="cpk">Api</span>.VerifyFolderPassword(id:&quot;33&quo
                         <td>the id of the folder where want to set order</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of Delete Folder-->
-            <!--Start of Update Folder Order-->
+            </table>          
             <h2 id="update-folder-order">Update Folder Order</h2>
             <blockquote>
                 <p>The Update Folder Order Request Code Example:
@@ -1272,8 +1233,7 @@ var response = <span class="cpk">Api</span>.VerifyFolderPassword(id:&quot;33&quo
 folders[20]=1&amp;
 folders[34]=2&amp;
 folders[7]=3&amp;
-folders[11]=4&quot;</code></pre>
-            <!-- .NET Code Request -->
+folders[11]=4&quot;</code></pre>           
             <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-order-req"> <img class="clippy" src="images/clippy.svg" alt="Copy"></button>
 <code id="tab-csharp-update-order-req" data-clipboard-title="csharp-update-order-req"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
@@ -1281,8 +1241,7 @@ var sortType = SortTypes.folder;
 string id = &quot;12&quot; ;
 string topId = &quot;1&quot;;
 string folderId = &quot;2&quot;
-var response = <span class="cpk">Api</span>.SortFolderOrFiles(sortType, id,topId, folderId);</code></pre>
-            <!-- End .NET Code Request -->
+var response = <span class="cpk">Api</span>.SortFolderOrFiles(sortType, id,topId, folderId);</code></pre>         
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
@@ -1322,26 +1281,19 @@ var response = <span class="cpk">Api</span>.SortFolderOrFiles(sortType, id,topId
                     </tr>
                 </tbody>
             </table>
-            <!--End of Update Folder-->
-            <!--End of Folders Functions-->
-
             <h1 id="profile">Profile</h1>
-            <p>Your Profile what you set.</p>
-            <!--get-profile-->
-            <!--Start of  Get Profile-->
+            <p>Your Profile what you set.</p>          
             <h2 id="get-profile">Get Profile</h2>
             <blockquote>
                 <p>The Get Profile Request Code Example: </p>
             </blockquote>
             <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-profile-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
 <code id="tab-shell-get-profile-req">curl -X POST https://app2.virtualbrix.net/rapi/get_profile/ -d \
-&quot;api_key=553a431e192d2553a431e1930f&quot;</code></pre>
-            <!-- .NET Code Request -->
+&quot;api_key=553a431e192d2553a431e1930f&quot;</code></pre>           
             <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-profile-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
 <code id="tab-csharp-get-profile-req" data-clipboard-title="csharp-get-profile-req"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
-var response = <span class="cpk">Api</span>.GetProfile();</code></pre>
-            <!-- End .NET Code Request -->
+var response = <span class="cpk">Api</span>.GetProfile();</code></pre>        
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
@@ -1389,9 +1341,7 @@ var response = <span class="cpk">Api</span>.GetProfile();</code></pre>
                         <td>the api_key you received on phone verification</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of Get Profile-->
-            <!--Start of Update Profile-->
+            </table>    
             <h2 id="update-profile">Update Profile</h2>
             <blockquote>
                 <p>The Update Profile Request Code Example: </p>
@@ -1405,8 +1355,7 @@ data[email]=testing@gmail.com&amp;
 data[is_public]=1&amp;
 data[language]=en_us&amp;
 data[mmc]=100&amp;
-data[play_beep]=1&quot;</code></pre>
-            <!-- .NET Code Request -->
+data[play_beep]=1&quot;</code></pre>        
             <pre class="highlight csharp tab-csharp" style="display: none;">
 <button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-profile-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
 <code id="tab-csharp-update-profile-req" data-clipboard-title="csharp-update-profile-req"><span class="cpk">using</span> Recording 
@@ -1426,8 +1375,7 @@ var updProfileReq = new ProfileRequest
     Plan = &quot;0&quot;,
     TimeZone = &quot;330&quot;
 };
-var response = <span class="cpk">Api</span>.UpdateProfile(updProfileReq);</code></pre>
-            <!-- End .NET Code Request -->
+var response = <span class="cpk">Api</span>.UpdateProfile(updProfileReq);</code></pre>           
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
@@ -1491,9 +1439,7 @@ var response = <span class="cpk">Api</span>.UpdateProfile(updProfileReq);</code>
                         <td>set profile private or public 0 or 1</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of Update Profile-->
-            <!--Start of Update Profile-->
+            </table>          
             <h2 id="update-profile-pic">Update Profile Picture</h2>
             <blockquote>
                 <p>The Update Profile Picture Request Code Example: </p>
@@ -1501,8 +1447,7 @@ var response = <span class="cpk">Api</span>.UpdateProfile(updProfileReq);</code>
             <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-profile-img-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
 <code id="tab-shell-update-profile-img-req">curl -X POST https://app2.virtualbrix.net/upload/update_profile_img/ -F
 &quot;file=@/var/www/apps/phone/picture.jpg&quot; -F
-&quot;api_key=557872b508520557872b50855c&quot;</code></pre>
-            <!-- .NET update request -->
+&quot;api_key=557872b508520557872b50855c&quot;</code></pre>         
             <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-profile-img-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
 <code id="tab-csharp-update-profile-img-req" data-clipboard-title="csharp update profile image"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
@@ -1517,8 +1462,7 @@ var dataLength = fileData.Length;
 fstream.Read(fileData, 0, fileData.Length);
 fstream.Close();
 httpParam.ContentType = &quot;application/octet-stream&quot;;
-var uploadResponse = <span class="cpk">Api</span>.UpdateProfileImage(fileData, httpParam);</code></pre>
-            <!--End of .NET update request -->
+var uploadResponse = <span class="cpk">Api</span>.UpdateProfileImage(fileData, httpParam);</code></pre>           
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
@@ -1554,10 +1498,8 @@ var uploadResponse = <span class="cpk">Api</span>.UpdateProfileImage(fileData, h
                         <td>the file data that need to be upload</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of Update Profile-->
-            <h1 id="settings">Settings</h1>
-            <!--Start of Get Settings-->
+            </table>     
+            <h1 id="settings">Settings</h1>           
             <h2 id="get-settings">Get Settings</h2>
             <blockquote>
                 <p>The Get Settings Request Code Example:</p>
@@ -1604,9 +1546,7 @@ var response = <span class="cpk">Api</span>.GetSettings();</code></pre>
                         <td>the api_key you received on phone verification</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of Get Settings-->
-            <!--Start of Update Settings-->
+            </table>           
             <h2 id="update-settings">Update Settings</h2>
             <blockquote>
                 <p>The Update Settings Request Code Example:</p>
@@ -1658,9 +1598,7 @@ var response = <span class="cpk">Api</span>.UpdateSettings(playBeep:&quot;yes&qu
                         <td>the value public/private</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of Update Settings-->
-            <!--Start of Get Translations-->
+            </table>        
             <h2 id="get-translations">Get Translations</h2>
             <blockquote>
                 <p>The Get Translations Request Code Example:</p>
@@ -1717,9 +1655,7 @@ var response = <span class="cpk">Api</span>.GetTranslations(language: &quot;de&q
                         <td>the language code are en_US/de</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of  Get Translations-->
-            <!--Start of Get Languages-->
+            </table>          
             <h2 id="get-languages">Get Languages</h2>
             <blockquote>
                 <p>The Get Languages Request Code Example: </p>
@@ -1768,9 +1704,7 @@ var response = <span class="cpk">Api</span>.GetLanguageList();</code></pre>
                         <td>the api_key you received on phone verification</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of  Get Languages-->
-            <!--Start of Get Phones-->
+            </table>        
             <h2 id="get-phones">Get Phones</h2>
             <blockquote>
                 <p>The Get Phones Request Code Example: </p>
@@ -1824,9 +1758,7 @@ var response = <span class="cpk">Api</span>.GetPhones();</code></pre>
                         <td>the api_key you received on phone verification</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of  Get Phones-->
-            <!--Start of Get Messages-->
+            </table>          
             <h2 id="get-messages">Get Messages</h2>
             <blockquote>
                 <p>The Get Messages Request Code Example: </p>
@@ -1885,9 +1817,7 @@ var response = <span class="cpk">Api</span>.GetMessages();</code></pre>
                         <td>the api_key you received on phone verification</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of  Get Messages-->
-            <!--Start of Update Device Token-->
+            </table>           
             <h2 id="update-device-token">Update Device Token</h2>
             <blockquote>
                 <p>The Update Device Token Request Code Example: </p>
@@ -1942,9 +1872,7 @@ var response = <span class="cpk">Api</span>.UpdateDeviceToken(deviceToken, devic
                         <td>the device_type are ios, android, mac, windows</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of Update Device Token-->
-            <!--Start of Buy Credits-->
+            </table>       
             <h2 id="buy-credits">Buy Credits</h2>
             <blockquote>
                 <p>The Buy Credits Request Code Example: </p>
@@ -2011,9 +1939,7 @@ var response = <span class="cpk">Api</span>.BuyCredits(amount, reciept, productI
                         <td>the device_type are android/iOS</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of Buy Credits-->
-            <!--Start of Notify User-->
+            </table>         
             <h2 id="notify-user">Notify User</h2>
             <blockquote>
                 <p>The Notify User Request Code Example: </p>
@@ -2075,8 +2001,7 @@ var response = <span class="cpk">Api</span>.NotifyUserCustom(title, body, produc
                         <td>the device_type are ios, android, mac, windows</td>
                     </tr>
                 </tbody>
-            </table>
-            <!--End of Notify User-->
+            </table>         
             <h1 id="errors">Errors</h1>
             <aside class="notice">
                 This error section listed.
