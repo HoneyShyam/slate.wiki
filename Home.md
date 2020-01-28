@@ -6,24 +6,9 @@
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-    <title>Recording - API Reference</title>
-    <link href="stylesheets/styles.css" rel="stylesheet" media="screen" />
-    <link href="stylesheets/screen.css" rel="stylesheet" media="screen" />
-    <link href="stylesheets/print.css" rel="stylesheet" media="print" />
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
-    <script src="https://unpkg.com/imagesloaded@4/imagesloaded.pkgd.js"></script>
-    <script src="javascripts/all.js"></script>
-    <script src="dist/clipboard.min.js"></script>
 </head>
 
-<body class="index" data-languages="[&quot;shell&quot;,&quot;csharp&quot;]">
-    <a href="#" id="nav-button">
-        <span>
-            NAV
-            <img src="images/navbar.png" alt="Navbar">
-        </span>
-    </a>
-    
+<body class="index" data-languages="[&quot;shell&quot;,&quot;csharp&quot;]">    
     <div class="page-wrapper">
         <div class="dark-box"></div>
         <div class="content">
@@ -31,26 +16,10 @@
             <p>Welcome to the Recording API! You can use our API to access Recording API endpoints, which can get information on various Recording files, and folders in our database for your account.</p>
             <p>We have language bindings in Shell, C#, JAVA, PHP, GO and many more! You can view code examples in the dark area to the right, and you can switch the programming language of the examples with the tabs in the top right.</p>
             <!--<p>This example API documentation page was created with <a href="https://github.com/lord/slate">Slate</a>. Feel free to edit it and use it as a base for your own API's documentation.</p>-->
-            <h1 id="authentication">Authentication</h1>
-            <!--<blockquote>
-                <p>To authorize, use this code:</p>
-            </blockquote>-->
-            <!--<pre class="highlight csharp tab-csharp" style="display: none;"><code><span class="nb">require</span> <span class="s1">'file'</span>
-    <span class="n">api</span> <span class="o">=</span> <span class="no">file</span><span class="o">::</span><span class="no">APIClient</span><span class="p">.</span><span class="nf">authorize!</span><span class="p">(</span><span class="s1">'553a431e192d2553a431e1930f'</span><span class="p">)</span>
-    </code></pre>-->
-            <!--<pre class="highlight python tab-python" style="display: none;"><code><span class="kn">import</span> <span class="nn">file</span>
-    <span class="n">api</span> <span class="o">=</span> <span class="n">file</span><span class="o">.</span><span class="n">authorize</span><span class="p">(</span><span class="s">'553a431e192d2553a431e1930f'</span><span class="p">)</span>
-    </code></pre>-->
-            <!--<pre class="highlight shell tab-shell" ><code><span class="c"># With shell, you can just pass the correct header with each request</span>
-curl <span class="s2">"https://app2.virtualbrix.net/rapi/"</span>
-  -H <span class="s2">"api_key: 553a431e192d2553a431e1930f"</span>
-</code></pre>-->
-            <!--<pre class="highlight javascript tab-javascript" style="display: none;"><code><span class="kr">const</span> <span class="nx">file</span> <span class="o">=</span> <span class="nx">require</span><span class="p">(</span><span class="s1">'file'</span><span class="p">);</span>
-    <span class="kd">let</span> <span class="nx">api</span> <span class="o">=</span> <span class="nx">file</span><span class="p">.</span><span class="nx">authorize</span><span class="p">(</span><span class="s1">'553a431e192d2553a431e1930f'</span><span class="p">);</span>
-    </code></pre>-->
-            <blockquote>
+            <h1 id="authentication">Authentication</h1>                      
+        <blockquote>
                 <p>Make sure to replace <code>553a431e192d2553a431e1930f</code> with your API key.</p>
-            </blockquote>
+           </blockquote>
             <p>Recording uses API keys to allow access to the API. You can register a new Recording API key at the time of verification.</p>
             <p>Recording expects for the API key to be included in all API requests to the server in a header that looks like the following:</p>
             <p><code>api_key: 553a431e192d2553a431e1930f</code></p>
