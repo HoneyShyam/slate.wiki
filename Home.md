@@ -1,13 +1,3 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-</head>
-
 <body class="index" data-languages="[&quot;shell&quot;,&quot;csharp&quot;]">    
     <div class="page-wrapper">
         <div class="dark-box"></div>
@@ -33,18 +23,18 @@
                     The Register Request Code Example:
                 </p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight" data-clipboard-target="#tab-shell-register-req"><img class="clippy"  src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight" data-clipboard-target="#tab-shell-register-req">Copy</button>
 <code id="tab-shell-register-req">curl -X POST https://app2.virtualbrix.net/rapi/register_phone/ -d \
 &quot;phone=+16463742122&amp;
 token=55942ee3894f51000530894&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-register-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-register-req">Copy</button>
 <code id="tab-csharp-register-req"><span  class="cpk">using</span> Recording;
 <span  class="cpk">Api</span>.Token="55942ee3894f51000530894";  
 var resp = <span  class="cpk">Api</span>.RegisterPhone("+1", "3133073896");</code></pre>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-before-copy="Copy" data-after-copy="Copied" data-clipboard-target="#register-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-before-copy="Copy" data-after-copy="Copied" data-clipboard-target="#register-resp">Copy</button>
 <code id="register-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;phone&quot;:&quot;+16463742122&quot;,
@@ -82,7 +72,7 @@ var resp = <span  class="cpk">Api</span>.RegisterPhone("+1", "3133073896");</cod
                     The Verify Phone Request Code Example:
                 </p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-verify-phone-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-verify-phone-req">Copy</button>
 <code id="tab-shell-verify-phone-req">curl -X POST https://app2.virtualbrix.net/rapi/verify_phone/ -d \
 &quot;phone=%2B16463742122
 &amp;code=54004&amp;mcc=300
@@ -90,7 +80,7 @@ var resp = <span  class="cpk">Api</span>.RegisterPhone("+1", "3133073896");</cod
 &amp;device_token=234
 &amp;device_type=android
 &amp;time_zone=10&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-verify-phone-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-verify-phone-req">Copy</button>
 <code id="tab-csharp-verify-phone-req"><span  class="cpk">using</span> Recording;   
 <span  class="cpk">VerifyPhoneRequest</span> verifyPhoneReq = <span class="kd">new</span> <span  class="cpk">VerifyPhoneRequest</span>
 {
@@ -108,7 +98,7 @@ var status =  <span  class="cpk">Api</span>.VerifyPhone(verifyPhoneReq);</span><
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-before-copy="Copy" data-after-copy="Copied" data-clipboard-target="#verify-phone-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-before-copy="Copy" data-after-copy="Copied" data-clipboard-target="#verify-phone-resp">Copy</button>
 <code id="verify-phone-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;phone&quot;:&quot;+16463742122&quot;,
@@ -178,13 +168,13 @@ var status =  <span  class="cpk">Api</span>.VerifyPhone(verifyPhoneReq);</span><
             <blockquote>
                 <p>The Get Files Request Code Example:</p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-files-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-files-req">Copy</button>
 <code id="tab-shell-get-files-req">curl -X POST https://app2.virtualbrix.net/rapi/get_files/ -d
 &quot;api_key=557872b508520557872b50855c
 &amp;page=0
 &amp;folder_id=4&quot;</code></pre>
             <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-files-req">
-                <img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+                Copy</button>
 <code id="tab-csharp-get-files-req"><span class="cpk">using Recording</span>
 <span><span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var param = new <span class="cpk">GetFileRequest</span>
@@ -198,7 +188,7 @@ var response = <span class="cpk">Api</span>.GetFiles(param);</span></code></pre>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#get-files-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#get-files-resp">Copy</button>
 <code id="get-files-resp"><span class="p">{
     &quot;status&quot;: &quot;ok&quot;,
     &quot;files&quot;: [
@@ -281,7 +271,7 @@ var response = <span class="cpk">Api</span>.GetFiles(param);</span></code></pre>
             <blockquote>
                 <p>The Create File Request Code Example:</p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-create-file-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-create-file-req">Copy</button>
 <code id="tab-shell-create-file-req">curl -X POST https://app2.virtualbrix.net/rapi/create_file/ -F
 &quot;file=@/var/www/apps/phone/message.wav&quot; -F
 &quot;api_key=557872b508520557872b50855c&quot; -F
@@ -293,7 +283,7 @@ var response = <span class="cpk">Api</span>.GetFiles(param);</span></code></pre>
 }&apos;</code></pre>
             <pre class="highlight csharp tab-csharp" style="display: none;">
 <button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-create-file-req">
-<img class="clippy" src="images/clippy.svg" alt="Copy">
+Copy
 </button>   
 <code id="tab-csharp-create-file-req"><span class="cpk">using</span> System.IO;
 <span class="cpk">using</span> Recording.Classes;
@@ -324,7 +314,7 @@ fileParam.ContentType = &quot;application/octet-stream&quot;;
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#create-file-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#create-file-resp">Copy</button>
 <code id="create-file-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&quot;File Uploaded Successfully&quot;,
@@ -366,13 +356,13 @@ fileParam.ContentType = &quot;application/octet-stream&quot;;
             <blockquote>
                 <p>The Create Meta File Request Code Example:</p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-create-meta-file-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-create-meta-file-req">Copy</button>
 <code id="tab-shell-create-meta-file-req">curl -X POST https://app2.virtualbrix.net/rapi/upload_meta_file/ -F
 &quot;file=@var/test.png&quot; -F
 &quot;api_key=59affde26a75f59affde26a7a3&quot; -F
 &quot;name=testfil&quot; -F
 &quot;parent_id=577&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-create-meta-file-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-create-meta-file-req">Copy</button>
 <code id="tab-csharp-create-meta-file-req"><span class="cpk">using</span> System.IO;
 <span class="cpk">using</span> Recording.Classes;
 <span class="cpk">using</span> Recording;
@@ -390,7 +380,7 @@ var dataLength = fileData.Length;</span>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#create-meta-file-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#create-meta-file-resp">Copy</button>
 <code id="create-meta-file-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&quot;Successfully Uploaded&quot;,
@@ -439,7 +429,7 @@ var dataLength = fileData.Length;</span>
                 <p>The Update Meta File Request Code Example:</p>
             </blockquote>
             <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-meta-file-req">
-                <img class="clippy" src="images/clippy.svg" alt="Copy">
+                Copy
             </button>
 <code id="tab-shell-update-meta-file-req">curl -X POST https://app2.virtualbrix.net/rapi/upload_meta_file/ -F
 &quot;file=@var/test.png&quot; -F
@@ -449,7 +439,7 @@ var dataLength = fileData.Length;</span>
 &quot;parent_id=577&quot;</code></pre>
             <pre class="highlight csharp tab-csharp">
 <button class="btn highlight csharp tab-csharp" style="display: none;" data-clipboard-target="#tab-csharp-update-meta-file-req">
-    <img class="clippy" src="images/clippy.svg" alt="Copy">
+    Copy
 </button>
 <code id="tab-csharp-update-meta-file-req"><span class="cpk">using</span> System.IO;
 <span class="cpk">using</span> Recording.Classes;
@@ -469,7 +459,7 @@ var response = <span class="cpk">Api</span>.UploadMetaFile(fileData, httpParam ,
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#update-meta-file-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#update-meta-file-resp">Copy</button>
 <code id="update-meta-file-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&quot;Successfully Uploaded&quot;,
@@ -507,11 +497,11 @@ var response = <span class="cpk">Api</span>.UploadMetaFile(fileData, httpParam ,
             <blockquote>
                 <p>The Get Meta Files Request Code Example:</p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-meta-files-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-meta-files-req">Copy</button>
 <code id="tab-shell-get-meta-files-req">curl -X POST https://app2.virtualbrix.net/rapi/get_meta_files/ -d \ 
 &quot;api_key=553a431e192d2553a431e1930f
 &amp;parent_id=1&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-meta-files-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-meta-files-req">Copy</button>
 <code id="tab-csharp-get-meta-files-req"><span class="cpk">using</span> System;
 <span class="cpk">using</span> Recording;
 string parentId = &quot;123&quot;;
@@ -520,7 +510,7 @@ var getMetaFilesResp = <span class="cpk">Api</span>.GetMetaFiles(parentId);</cod
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight" data-clipboard-target="#get-meta-files-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight" data-clipboard-target="#get-meta-files-resp">Copy</button>
 <code id="get-meta-files-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;meta_files&quot;:[
@@ -570,12 +560,12 @@ var getMetaFilesResp = <span class="cpk">Api</span>.GetMetaFiles(parentId);</cod
             <blockquote>
                 <p>The Delete Meta Files Request Code Example:</p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-delete-meta-files-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-delete-meta-files-req">Copy</button>
 <code id="tab-shell-delete-meta-files-req">curl -X POST https://app2.virtualbrix.net/rapi/delete_meta_files/ -d \
 &quot;api_key=553a431e192d2553a431e1930f
 &amp;ids=1,2,4&quot; // or parent_id=19
 </code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-delete-meta-files-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-delete-meta-files-req">Copy</button>
 <code id="tab-csharp-delete-meta-files-req"><span class="cpk">using Recording;</span>
 var fileId = &quot;123&quot;;
 Api.ApiKey = &quot;557872b508520557872b50855c&quot;;
@@ -583,7 +573,7 @@ var getMetaFilesResp = <span class="cpk">Api</span>.DeleteMetaFiles(ids: "697,69
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#delete-meta-files-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#delete-meta-files-resp">Copy</button>
 <code id="delete-meta-files-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&quot;Deleted Successfully&quot;
@@ -623,7 +613,7 @@ var getMetaFilesResp = <span class="cpk">Api</span>.DeleteMetaFiles(ids: "697,69
             <blockquote>
                 <p>The Update File Request Code Example: </p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-file-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-file-req">Copy</button>
 <code id="tab-shell-update-file-req">curl -X POST https://app2.virtualbrix.net/rapi/update_file/ -d \
 &quot;api_key=557872b508520557872b50855c
 &amp;id=11
@@ -637,7 +627,7 @@ var getMetaFilesResp = <span class="cpk">Api</span>.DeleteMetaFiles(ids: "697,69
 &amp;name=first reording
 &amp;remind_days=10
 &amp;remind_date=10-jan-2020 23:23:52</code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-file-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-file-req">Copy</button>
 <code id="tab-csharp-update-file-req"><span class="cpk">using</span> Recording;
 <span class="cpk">UpdateFileRequest</span> options = new <span class="cpk">UpdateFileRequest</span>
 {
@@ -651,7 +641,7 @@ response = <span class="cpk">Api</span>.UpdateFile(options);</code></pre>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#update-file-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#update-file-resp">Copy</button>
 <code id="update-file-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&quot;Successfully saved&quot;
@@ -785,10 +775,10 @@ response = <span class="cpk">Api</span>.DeleteFiles(ids:&quot;1,2&quot;);</code>
             <blockquote>
                 <p>The Clone File Request Code Example:</p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-clone-file-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-clone-file-req">Copy</button>
 <code id="tab-shell-clone-file-req">curl -X POST https://app2.virtualbrix.net/rapi/clone_files/ -d \
 &quot;api_key=557872b508520557872b50855c&amp;id=1&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-clone-file-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-clone-file-req">Copy</button>
 <code id="tab-csharp-clone-file-req"><span class="cpk">using</span><span> System</span>
 <span class="cpk">using</span> Recording
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
@@ -798,7 +788,7 @@ var response = <span class="cpk">Api</span>.CloneFile(cloneFileId);
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#clone-file-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#clone-file-resp">Copy</button>
 <code id="clone-file-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&quot;Successfully Cloned&quot;,
@@ -836,20 +826,20 @@ var response = <span class="cpk">Api</span>.CloneFile(cloneFileId);
             <blockquote>
                 <p>The Update Star Request Code Example:</p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-star-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-star-req">Copy</button>
 <code id="tab-shell-update-star-req">curl -X POST https://app2.virtualbrix.net/rapi/update_star/ -d \
 &quot;api_key=553a431e192d2553a431e1930f
 &amp;star=1
 &amp;type=file
 &amp;id=55&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-star-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-star-req">Copy</button>
 <code id="tab-csharp-update-star-req"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var response = <span class="cpk">Api</span>.UpdateStar(id: 1020, star: "0", type: "file");</code></pre>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#update-star-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#update-star-resp">Copy</button>
 <code id="update-star-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&quot;Successfully Updated&quot;,
@@ -897,19 +887,19 @@ var response = <span class="cpk">Api</span>.UpdateStar(id: 1020, star: "0", type
             <blockquote>
                 <p>The Recover File Request Code Example:</p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-recover-file-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-recover-file-req">Copy</button>
 <code id="tab-shell-recover-file-req">curl -X POST https://app2.virtualbrix.net/rapi/recover_file/ -d \
 &quot;api_key=553a431e192d2553a431e1930f
 &amp;id=4
 &amp;folder_id=34&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-recover-file-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-recover-file-req">Copy</button>
 <code id="tab-csharp-recover-file-req"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var response = <span class="cpk">Api</span>.RecoverFile(id: 1025);</code></pre>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#recover-file-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#recover-file-resp">Copy</button>
 <code id="recover-file-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&quot;Successfully Recovered&quot;
@@ -951,7 +941,7 @@ var response = <span class="cpk">Api</span>.RecoverFile(id: 1025);</code></pre>
             <blockquote>
                 <p>The Update File Order Request Code Example:</p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-file-order-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-file-order-req">Copy</button>
 <code id="tab-shell-update-file-order-req">curl -X POST https://app2.virtualbrix.net/rapi/update_order/ -d \
 &quot;api_key=553a431e192d2553a431e1930f&amp;
 files[20]=1&amp;
@@ -959,7 +949,7 @@ files[34]=2&amp;
 files[7]=3&amp;
 files[11]=4&quot;</code></pre>
             <!-- .NET Code Request -->
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-file-order-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-file-order-req">Copy</button>
 <code id="tab-csharp-update-file-order-req" data-clipboard-title="csharp-update-file-order-req"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var sortType = SortTypes.file; 
@@ -971,7 +961,7 @@ var response = <span class="cpk">Api</span>.SortFolderOrFiles(sortType, id,topId
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#update-file-order-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#update-file-order-resp">Copy</button>
 <code id="update-file-order-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&quot;Successfully Updated&quot;
@@ -1016,17 +1006,17 @@ var response = <span class="cpk">Api</span>.SortFolderOrFiles(sortType, id,topId
             <blockquote>
                 <p>The Get Folder Request Code Example:</p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-folders-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-folders-req">Copy</button>
 <code id="tab-shell-get-folders-req">curl -X POST https://app2.virtualbrix.net/rapi/get_folders/ -d \
 &quot;api_key=557872b508520557872b50855c&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-folders-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-folders-req">Copy</button>
 <code id="tab-csharp-get-folders-req"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var response = <span class="cpk">Api</span>.GetFolders();</code></pre>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#get-folders-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#get-folders-resp">Copy</button>
 <code id="get-folders-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;folders&quot;:[
@@ -1070,17 +1060,17 @@ var response = <span class="cpk">Api</span>.GetFolders();</code></pre>
             <blockquote>
                 <p>The Create FolderRequest Code Example:
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-create-folder-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button></p><code id="tab-shell-create-folder-req">curl -X POST https://app2.virtualbrix.net/rapi/create_folder/ -d \
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-create-folder-req">Copy</button></p><code id="tab-shell-create-folder-req">curl -X POST https://app2.virtualbrix.net/rapi/create_folder/ -d \
 &quot;api_key=553a431e192d2553a431e1930f&amp;
 name=&quot;TestFolder&quot;&amp;
 pass=&quot;1234&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-create-folder-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button></p><code id="tab-csharp-create-folder-req"><span class="cpk">using</span> Recording 
+            <pre class="highlight csharp tab-csharp"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-create-folder-req">Copy</button></p><code id="tab-csharp-create-folder-req"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var response = <span class="cpk">Api</span>.CreateFolder(name:&quot;testFolder&quot;, pass: &quot;1234&quot;);</code></pre>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#create-folder-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#create-folder-resp">Copy</button>
 <code id="create-folder-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;id&quot;:&quot;3&quot;,
@@ -1122,13 +1112,13 @@ var response = <span class="cpk">Api</span>.CreateFolder(name:&quot;testFolder&q
             <blockquote>
                 <p>The Verify Folder Password Request Code Example:</p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-verify-folder-pass-req" data-clipboard-title="tab-shell-verify-folder-pass"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-verify-folder-pass-req" data-clipboard-title="tab-shell-verify-folder-pass">Copy</button>
 <code id="tab-shell-verify-folder-pass-req">curl -X POST https://app2.virtualbrix.net/rapi/verify_folder_pass/ -d \ 
 &quot;api_key=557872b508520557872b50855c
 &amp;pass=1234
 &amp;id=3&quot;</code></pre>
             <!-- .NET Code Request -->
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-verify-folder-pass-req" data-clipboard-title="tab-shell-verify-folder-pass"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-verify-folder-pass-req" data-clipboard-title="tab-shell-verify-folder-pass">Copy</button>
 <code id="tab-csharp-verify-folder-pass-req" data-clipboard-title="csharp-verify-folder-pass"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var response = <span class="cpk">Api</span>.VerifyFolderPassword(name:&quot;testFolder&quot;, pass: &quot;1234&quot;);</code></pre>
@@ -1136,7 +1126,7 @@ var response = <span class="cpk">Api</span>.VerifyFolderPassword(name:&quot;test
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight" data-clipboard-target="#verify-folder-pass-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight" data-clipboard-target="#verify-folder-pass-resp">Copy</button>
 <code id="verify-folder-pass-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&apos;Password is Correct&quot;,
@@ -1176,19 +1166,19 @@ var response = <span class="cpk">Api</span>.VerifyFolderPassword(name:&quot;test
             <blockquote>
                 <p>The Delete Folder Request Code Example: </p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-delete-folder-req" data-clipboard-title="tab-shell-verify-folder-pass"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-delete-folder-req" data-clipboard-title="tab-shell-verify-folder-pass">Copy</button>
 <code id="tab-shell-delete-folder-req">curl -X POST https://app2.virtualbrix.net/rapi/delete_folder/ -d \
 &quot;api_key=557872b508520557872b50855c
 &amp;id=33
 &amp;move_to=10&quot;</code></pre>        
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-delete-folder-req" data-clipboard-title="tab-csharp-delete-folder"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-delete-folder-req" data-clipboard-title="tab-csharp-delete-folder">Copy</button>
 <code id="tab-csharp-delete-folder-req" data-clipboard-title="csharp-delete-folder-req"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var response = <span class="cpk">Api</span>.VerifyFolderPassword(id:&quot;33&quot;, move_to: &quot;10&quot;);</code></pre>
                        <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#delete-folder-resp"> <img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#delete-folder-resp"> Copy</button>
 <code id="delete-folder-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&quot;Deleted Successfully&quot;
@@ -1227,14 +1217,14 @@ var response = <span class="cpk">Api</span>.VerifyFolderPassword(id:&quot;33&quo
             <blockquote>
                 <p>The Update Folder Order Request Code Example:
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-order-req"> <img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-order-req"> Copy</button>
 <code id="tab-shell-update-order-req">curl -X POST https://app2.virtualbrix.net/rapi/update_order/ -d \
 &quot;api_key=553a431e192d2553a431e1930f&amp;
 folders[20]=1&amp;
 folders[34]=2&amp;
 folders[7]=3&amp;
 folders[11]=4&quot;</code></pre>           
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-order-req"> <img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-order-req"> Copy</button>
 <code id="tab-csharp-update-order-req" data-clipboard-title="csharp-update-order-req"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var sortType = SortTypes.folder; 
@@ -1245,7 +1235,7 @@ var response = <span class="cpk">Api</span>.SortFolderOrFiles(sortType, id,topId
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#update-order-resp"> <img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#update-order-resp"> Copy</button>
 <code id="update-order-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&quot;Successfully Updated&quot;
@@ -1287,17 +1277,17 @@ var response = <span class="cpk">Api</span>.SortFolderOrFiles(sortType, id,topId
             <blockquote>
                 <p>The Get Profile Request Code Example: </p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-profile-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-profile-req">Copy</button>
 <code id="tab-shell-get-profile-req">curl -X POST https://app2.virtualbrix.net/rapi/get_profile/ -d \
 &quot;api_key=553a431e192d2553a431e1930f&quot;</code></pre>           
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-profile-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-profile-req">Copy</button>
 <code id="tab-csharp-get-profile-req" data-clipboard-title="csharp-get-profile-req"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var response = <span class="cpk">Api</span>.GetProfile();</code></pre>        
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#get-profile-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#get-profile-resp">Copy</button>
 <code id="get-profile-resp">{
     &quot;status&quot;: &quot;ok&quot;,
     &quot;profile&quot;:{
@@ -1346,7 +1336,7 @@ var response = <span class="cpk">Api</span>.GetProfile();</code></pre>
             <blockquote>
                 <p>The Update Profile Request Code Example: </p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-profile-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-profile-req">Copy</button>
 <code id="tab-shell-update-profile-req">curl -X POST https://app2.virtualbrix.net/rapi/update_profile/ -d \
 &quot;api_key=553a431e192d2553a431e1930f&amp;
 data[f_name]=TestfirstName&amp;
@@ -1357,7 +1347,7 @@ data[language]=en_us&amp;
 data[mmc]=100&amp;
 data[play_beep]=1&quot;</code></pre>        
             <pre class="highlight csharp tab-csharp" style="display: none;">
-<button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-profile-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+<button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-profile-req">Copy</button>
 <code id="tab-csharp-update-profile-req" data-clipboard-title="csharp-update-profile-req"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var updProfileReq = new ProfileRequest
@@ -1379,7 +1369,7 @@ var response = <span class="cpk">Api</span>.UpdateProfile(updProfileReq);</code>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#update-profile-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#update-profile-resp">Copy</button>
 <code id="update-profile-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&quot;Profile Updated&quot;,
@@ -1444,11 +1434,11 @@ var response = <span class="cpk">Api</span>.UpdateProfile(updProfileReq);</code>
             <blockquote>
                 <p>The Update Profile Picture Request Code Example: </p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-profile-img-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-profile-img-req">Copy</button>
 <code id="tab-shell-update-profile-img-req">curl -X POST https://app2.virtualbrix.net/upload/update_profile_img/ -F
 &quot;file=@/var/www/apps/phone/picture.jpg&quot; -F
 &quot;api_key=557872b508520557872b50855c&quot;</code></pre>         
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-profile-img-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-profile-img-req">Copy</button>
 <code id="tab-csharp-update-profile-img-req" data-clipboard-title="csharp update profile image"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var strFile = &quot;C:\\temp\profile_picture.jpg&quot;;
@@ -1466,7 +1456,7 @@ var uploadResponse = <span class="cpk">Api</span>.UpdateProfileImage(fileData, h
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#update-profile-img-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#update-profile-img-resp">Copy</button>
 <code id="update-profile-img-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&quot;Profile Picture Updated&quot;,
@@ -1504,17 +1494,17 @@ var uploadResponse = <span class="cpk">Api</span>.UpdateProfileImage(fileData, h
             <blockquote>
                 <p>The Get Settings Request Code Example:</p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-settings-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-settings-req">Copy</button>
 <code id="tab-shell-get-settings-req">curl -X POST https://app2.virtualbrix.net/rapi/get_settings/ -d \
 &quot;api_key=553a431e192d2553a431e1930f&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-settings-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-settings-req">Copy</button>
 <code id="tab-csharp-get-settings-req" data-clipboard-title="csharp get settings"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var response = <span class="cpk">Api</span>.GetSettings();</code></pre>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#get-settings-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#get-settings-resp">Copy</button>
 <code id="get-settings-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;settings&quot;:
@@ -1551,19 +1541,19 @@ var response = <span class="cpk">Api</span>.GetSettings();</code></pre>
             <blockquote>
                 <p>The Update Settings Request Code Example:</p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-settings-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-settings-req">Copy</button>
 <code id="tab-shell-update-settings-req">curl -X POST https://app2.virtualbrix.net/rapi/update_settings/ -d \
 &quot;api_key=557872b508520557872b50855c
 &amp;play_beep=yes
 &amp;files_permission=public&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-settings-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-settings-req">Copy</button>
 <code id="tab-csharp-update-settings-req" data-clipboard-title="csharp update settings"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var response = <span class="cpk">Api</span>.UpdateSettings(playBeep:&quot;yes&quot;, filesPermission:&quot;private&quot;)</code></pre>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight" data-clipboard-target="#update-settings-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight" data-clipboard-target="#update-settings-resp">Copy</button>
 <code id="update-settings-resp">{
     &quot;status&quot;:&quot;ok&quot;,
     &quot;msg&quot;:&quot;Successfully Updated&quot;,
@@ -1603,19 +1593,19 @@ var response = <span class="cpk">Api</span>.UpdateSettings(playBeep:&quot;yes&qu
             <blockquote>
                 <p>The Get Translations Request Code Example:</p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-translations-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-translations-req">Copy</button>
 <code id="tab-shell-get-translations-req">curl -X POST https://app2.virtualbrix.net/rapi/get_translations/ -d\
 &quot;api_key=553a431e192d2553a431e1930f
 &amp;language=de&quot;</code></pre>
             <pre class="highlight csharp tab-csharp" style="display: none;">
-<button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-translations-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+<button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-translations-req">Copy</button>
 <code id="tab-csharp-get-translations-req" data-clipboard-title="csharp get translations"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var response = <span class="cpk">Api</span>.GetTranslations(language: &quot;de&quot;);</code></pre>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight" data-clipboard-target="#get-translations-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight" data-clipboard-target="#get-translations-resp">Copy</button>
 <code id="get-translations-resp">{
     &quot;status&quot;: &quot;ok&quot;,
     &quot;translation&quot;: 
@@ -1660,17 +1650,17 @@ var response = <span class="cpk">Api</span>.GetTranslations(language: &quot;de&q
             <blockquote>
                 <p>The Get Languages Request Code Example: </p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-languages-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-languages-req">Copy</button>
 <code id="tab-shell-get-languages-req">curl -X POST https://app2.virtualbrix.net/rapi/get_languages/ -d\
 &quot;api_key=553a431e192d2553a431e1930f&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-languages-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-languages-req">Copy</button>
 <code id="tab-csharp-get-languages-req" data-clipboard-title="csharp Get Language List"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var response = <span class="cpk">Api</span>.GetLanguageList();</code></pre>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#get-languages-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#get-languages-resp">Copy</button>
 <code id="get-languages-resp">{
     &quot;status&quot;: &quot;ok&quot;,
     &quot;languages&quot;:
@@ -1709,17 +1699,17 @@ var response = <span class="cpk">Api</span>.GetLanguageList();</code></pre>
             <blockquote>
                 <p>The Get Phones Request Code Example: </p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-phones-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-phones-req">Copy</button>
 <code id="tab-shell-get-phones-req">curl -X POST https://app2.virtualbrix.net/rapi/get_phones/ -d\
 &quot;api_key=553a431e192d2553a431e1930f&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-phones-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-phones-req">Copy</button>
 <code id="tab-csharp-get-phones-req" data-clipboard-title="csharp Get phones List"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var response = <span class="cpk">Api</span>.GetPhones();</code></pre>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#get-phones-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#get-phones-resp">Copy</button>
 <code id="get-phones-resp">[
     {
         &quot;phone_number&quot;: &quot;+14096008006&quot;,
@@ -1763,17 +1753,17 @@ var response = <span class="cpk">Api</span>.GetPhones();</code></pre>
             <blockquote>
                 <p>The Get Messages Request Code Example: </p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-messages-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-get-messages-req">Copy</button>
 <code id="tab-shell-get-messages-req">curl -X POST https://app2.virtualbrix.net/rapi/get_messages/ -d\
 &quot;api_key=553a431e192d2553a431e1930f&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-messages-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-get-messages-req">Copy</button>
 <code id="tab-csharp-get-messages-req" data-clipboard-title="Get Messages List"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var response = <span class="cpk">Api</span>.GetMessages();</code></pre>
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#get-messages-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#get-messages-resp">Copy</button>
 <code id="get-messages-resp">{
     &quot;status&quot;: &quot;ok&quot;,
     &quot;msgs&quot;: [
@@ -1822,13 +1812,13 @@ var response = <span class="cpk">Api</span>.GetMessages();</code></pre>
             <blockquote>
                 <p>The Update Device Token Request Code Example: </p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-device-token-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-update-device-token-req">Copy</button></button>
 <code id="tab-shell-update-device-token-req">curl -X POST https://app2.virtualbrix.net/rapi/update_device_token/ -d \
 &quot;api_key=553a431e192d2553a431e1930f
 &amp;device_token=devicetokenvalue
 &amp;device_type=ios&quot;</code></pre>
             <pre class="highlight csharp tab-csharp" style="display: none;">
-<button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-device-token-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+<button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-update-device-token-req">Copy</button>
 <code id="tab-csharp-update-device-token-req" data-clipboard-title="Update Device Token"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 var deviceType = <span class="cpk">DeviceType</span>.windows; // set your request device
@@ -1837,7 +1827,7 @@ var response = <span class="cpk">Api</span>.UpdateDeviceToken(deviceToken, devic
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight" data-clipboard-target="#update-device-token-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button></button>
+            <pre class="highlight json tab-json"><button class="btn highlight" data-clipboard-target="#update-device-token-resp">Copy</button></button>
 <code id="update-device-token-resp">{
     &quot;status&quot;: &quot;ok&quot;,
     &quot;msg&quot;: &quot;Successfully Updated&quot;,
@@ -1877,14 +1867,14 @@ var response = <span class="cpk">Api</span>.UpdateDeviceToken(deviceToken, devic
             <blockquote>
                 <p>The Buy Credits Request Code Example: </p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-buy-credits-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-buy-credits-req">Copy</button>
 <code id="tab-shell-buy-credits-req">curl -X POST https://app2.virtualbrix.net/rapi/buy_credits/ -d \
 &quot;api_key=553a431e192d2553a431e1930f
 &amp;amount=2
 &amp;product_id=123
 &amp;device_type=android
 &amp;reciept=11&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-buy-credits-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-buy-credits-req">Copy</button>
 <code id="tab-csharp-buy-credits-req" data-clipboard-title="Buy Credits"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 string amount = &quot;2&quot;;
@@ -1895,7 +1885,7 @@ var response = <span class="cpk">Api</span>.BuyCredits(amount, reciept, productI
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight" data-clipboard-target="#buy-credits-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight" data-clipboard-target="#buy-credits-resp">Copy</button>
 <code id="buy-credits-resp">{
     &quot;status&quot;:&quot;error&quot;, //  &quot;status&quot;:&quot;ok&quot; for success response
     &quot;msg&quot;:&quot;Invalid Reciept&quot;
@@ -1944,13 +1934,13 @@ var response = <span class="cpk">Api</span>.BuyCredits(amount, reciept, productI
             <blockquote>
                 <p>The Notify User Request Code Example: </p>
             </blockquote>
-            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-notify-user-custom-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight shell tab-shell"><button class="btn highlight shell tab-shell" data-clipboard-target="#tab-shell-notify-user-custom-req">Copy</button>
 <code id="tab-shell-notify-user-custom-req">curl -X POST https://app2.virtualbrix.net/rapi/notify_user_custom/ -d \
 &quot;api_key=553a431e192d2553a431e1930f
 &amp;title=test
 &amp;body=test body
 &amp;device_type=android&quot;</code></pre>
-            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-notify-user-custom-req"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight csharp tab-csharp" style="display: none;"><button class="btn highlight csharp tab-csharp" data-clipboard-target="#tab-csharp-notify-user-custom-req">Copy</button>
 <code id="tab-csharp-notify-user-custom-req" data-clipboard-title="notify user custom"><span class="cpk">using</span> Recording 
 <span class="cpk">Api</span>.ApiKey = &quot;557872b508520557872b50855c&quot;;
 string title = &quot;Recording Notification&quot;;
@@ -1961,7 +1951,7 @@ var response = <span class="cpk">Api</span>.NotifyUserCustom(title, body, produc
             <blockquote>
                 <p>The above command returns JSON structured like this:</p>
             </blockquote>
-            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#notify-user-custom-resp"><img class="clippy" src="images/clippy.svg" alt="Copy"></button>
+            <pre class="highlight json tab-json"><button class="btn highlight json tab-json" data-clipboard-target="#notify-user-custom-resp">Copy</button>
 <code id="notify-user-custom-resp">{
     4   // 4=success
     // 3=not delivered
@@ -2070,5 +2060,3 @@ var response = <span class="cpk">Api</span>.NotifyUserCustom(title, body, produc
         </div>
     </div>   
 </body>
-
-</html>
